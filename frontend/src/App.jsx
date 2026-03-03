@@ -14,7 +14,7 @@ const Navbar = () => (
 
 const Hero = () => (
   <header className="w-full p-20 bg-slate-950 flex flex-col items-center justify-center text-center">
-    <h1 className="text-5xl font-extrabold text-white mb-6">Welcome to the Future</h1>
+    <h1 className="text-5xl font-extrabold text-white mb-6">Welcome to Wednesday AI - LIVE</h1>
     <p className="text-lg text-slate-400 max-w-2xl mb-8">Build beautiful UI dynamically using our new AI component assembler.</p>
     <button className="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3 px-8 rounded-full">Get Started</button>
   </header>
